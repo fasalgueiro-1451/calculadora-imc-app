@@ -1,36 +1,39 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+Calculadora de Índice de Massa Corporal (IMC)
+Esta é uma aplicação web interativa desenvolvida em Next.js (App Router) e React que permite aos usuários calcular seu Índice de Massa Corporal (IMC) e receber uma classificação instantânea de seu estado nutricional de acordo com os padrões da Organização Mundial da Saúde (OMS).
 
-## Getting Started
+O projeto foi criado com o objetivo de demonstrar o uso de Componentes Cliente ('use client') para gerenciar o estado da aplicação (useState) no ecossistema Next.js.
 
-First, run the development server:
+✨ Funcionalidades
+Cálculo em Tempo Real: Calcula o IMC com base no peso (kg) e altura (m) inseridos pelo usuário.
 
-```bash
+Classificação Imediata: Exibe a classificação nutricional completa (Magreza, Peso Normal, Sobrepeso, Obesidade Grau I, II e III).
+
+Conteúdo Educacional: Contém informações detalhadas da OMS sobre a fórmula do IMC, a tabela de classificação e os riscos à saúde associados ao baixo peso e ao excesso de peso.
+
+🛠️ Tecnologias Utilizadas
+Framework: Next.js 14+ (App Router)
+
+Linguagem: JavaScript
+
+Biblioteca: React (com uso de Hooks: useState)
+
+Estilo: CSS embutido (Inline Styles)
+
+Plataforma de Deploy: Vercel
+
+🚀 Como Rodar o Projeto Localmente
+Se você deseja executar e modificar o projeto na sua máquina:
+
+Clone o Repositório (Baixe o código):
+
+git clone https://github.com/fasalgueiro-1451/calculadora-imc-app.git
+Navegue até a Pasta:
+
+cd calculadora-imc-app
+Instale as Dependências:
+
+npm install
+Inicie o Servidor de Desenvolvimento:
+
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
-
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
-
-You can start editing the page by modifying `app/page.js`. The page auto-updates as you edit the file.
-
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
-
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+O aplicativo estará disponível em: http://localhost:3000
